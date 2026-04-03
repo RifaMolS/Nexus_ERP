@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Scratch Files (Nexus ERP Specific)
+inspect_doc.py
+read_head.py
+read_head_2.py
+read_head_3.py
+apply_hf.py
+check_pdf.py
+find_*.py
+generate_docx.py
+inspect_hf.py
+read_context.py
+read_workflow.py
+refine_hf.py
+search_intro.py
+verify_xml.py
+~$*.docx
